@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 80px 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: crimson;
+  color: white;
+  text-decoration: none;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+section {
+  padding: 60px 20px;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills li {
+  margin: 10px 0;
+}
+
+.projects {
+  background: #1a1a1a;
+}
+
+.project-card {
+  background: #222;
+  margin: 20px auto;
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+}
